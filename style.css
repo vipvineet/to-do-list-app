@@ -1,0 +1,75 @@
+body {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  height: 100vh;
+  background-color: black;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  background-color: rgb(36, 35, 35);
+  text-align: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+input {
+  background-color: rgb(46, 46, 46);
+  color: white;
+  border: none;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+#add-task-btn {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  background-color: blueviolet;
+  cursor: pointer;
+}
+
+#add-task-btn:hover {
+  background-color: rgb(106, 21, 185);
+}
+
+ul {
+  padding-left: 0;
+}
+
+li {
+  background-color: rgb(46, 46, 46);
+  list-style-type: none;
+  padding: 8px;
+  margin: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+li button {
+  background-color: #d32f2f;
+  border: none;
+  padding: 5px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+li button:hover {
+  background-color: #b71c1c;
+}
